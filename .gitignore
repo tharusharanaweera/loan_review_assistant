@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+node_modules/
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
+agent/memory_store/
+api/__pycache__/
+agent/__pycache__/
